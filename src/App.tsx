@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Axe, Pickaxe, Sprout, Rabbit, Hammer, House, Package, UserRound, TreePine, Mountain, Utensils, ChevronRight, Crown, Clock3, Plus, Check, Lock } from 'lucide-react'
+import { Axe, Pickaxe, Sprout, Rabbit, Hammer, House, Package, UserRound, TreePine, Mountain, Utensils, ChevronRight, Crown, Clock3, Check, Lock } from 'lucide-react'
 
 type Resource = 'logs' | 'stone' | 'food'
 type Activity = 'woodcutting' | 'mining' | 'foraging' | 'hunting'
