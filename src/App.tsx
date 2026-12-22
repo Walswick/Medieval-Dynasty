@@ -58,7 +58,6 @@ export default function App() {
   useEffect(() => { localStorage.setItem('medieval-dynasty-save', JSON.stringify(save)) }, [save])
   const active = rates[save.activity]
   const activeSkill = save.skills[save.activity]
-  const progress = Math.min(100, activeSkill.xp / xpNeeded(activeSkill.level) * 100)
   const setActivity = (activity: Activity) => setSave(s => ({ ...s, activity, lastTick: Date.now() }))
   const build = (id: string) => {
     const p = projects.find(x => x.id === id)
