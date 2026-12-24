@@ -51,3 +51,16 @@ The game continues to use the existing browser storage key `medieval-dynasty-sav
 This is a substantial playable foundation, not yet a fully balanced final release of every design discussed. Construction has timed projects, but crafting recipes still resolve immediately rather than using the full queued production system; storage capacity is displayed but not yet enforced by weighted reservations; shipment routes are manual (automated recurring routes and vehicle upgrades remain); the full multi-stage happiness/health/illness/death model, policy system, complete regional map, combat, and all dynasty Chronicle details still need further implementation and playtesting. Some specialist bonuses are active on gathering and trade, while several profession-specific effects remain to be completed.
 
 The connected economy and progression should be treated as an early playable implementation. Test a fresh save and a migrated save before relying on it as the only copy.
+
+## Playtesting update — December 2026
+
+This version incorporates the latest playtesting changes:
+
+- The founder is a resident in the workforce and can be assigned to ongoing jobs from the Villagers page.
+- Resource sites are constructed once per settlement. Gathering jobs have no worker-slot cap.
+- The building list reveals a small set of relevant projects as prerequisites are met, and completed one-time projects disappear.
+- Expeditions reveal progressively; visible expeditions show their requirements.
+- Rare specialist encounters are much less frequent and require an explicit invitation before the specialist joins. Exploration discoveries remain recruitable from the specialist collection.
+- The Overview page includes a confirmed **Reset save and start fresh** action for the current browser.
+
+A small founding stockpile is provided so the player can construct the first shelter, woodcutter camp, and quarry before ongoing gathering begins. Existing version 3 saves are migrated to version 4 and retain their settlements and progress; an empty, pre-building first settlement receives the same bootstrap stockpile.
