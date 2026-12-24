@@ -5,3 +5,4 @@
 .shipment-form{display:grid;grid-template-columns:1.2fr 1fr 90px auto;gap:8px;margin:14px 0}.shipment-form select,.shipment-form input{min-width:0;background:#111a14;color:#e9e6dc;border:1px solid #ffffff25;border-radius:7px;padding:10px;font-size:10px}@media(max-width:680px){.shipment-form{grid-template-columns:1fr 1fr}.shipment-form input{width:100%}}
 .gather-spinner{width:14px;height:14px;border:2px solid #6d684f;border-top-color:#171d16;border-radius:50%;display:inline-block;animation:spin .7s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
+.expedition-requirements{display:flex;flex-direction:column;gap:5px;margin:12px 0;padding:10px 12px;border-radius:10px;background:rgba(120,110,90,.08)}.expedition-requirements b{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}.expedition-requirements small{font-size:.82rem}.expedition-requirements .met{color:#43865b}.expedition-requirements .unmet{color:#b47a3a}
